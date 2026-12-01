@@ -1,0 +1,4 @@
+import React from 'react';
+export const h=React.createElement;
+export function Feedback({request,success}){if(request.status==='loading')return h('p',{role:'status',className:'alert alert-light'},'Cargando…');if(request.status==='error')return h('p',{role:'alert',className:'alert alert-danger'},request.error);if(request.status==='success'&&success)return h('p',{role:'status',className:'alert alert-success'},success);return null;}
+export function Field({label,name,value,onChange,type='text',multiline=false,required=true}){return h('div',{className:'mb-3'},h('label',{htmlFor:name,className:'form-label'},label),h(multiline?'textarea':'input',{id:name,name,className:'form-control',value,onChange:e=>onChange(e.target.value),required,...(multiline?{rows:5}:{type})}));}

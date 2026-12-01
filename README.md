@@ -64,7 +64,7 @@ Ambas suites inician un servidor aislado con datos temporales. CAPTURE_EVIDENCE=
 
 ## Despliegue
 Repositorio: https://github.com/MonetJuan/jardin-digital
-URL de producción: pendiente de activación y comprobación.
+URL de producción (facilitada tras desplegar): https://jardin-digital.onrender.com/ — comprobación independiente pendiente.
 
 [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https%3A%2F%2Fgithub.com%2FMonetJuan%2Fjardin-digital)
 

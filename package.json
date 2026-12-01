@@ -1,0 +1,17 @@
+{
+  "name": "jardin-digital",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "api": "node server/index.mjs",
+    "build": "vite build",
+    "start": "node server/index.mjs",
+    "test": "python -m unittest discover -s tests -v",
+    "test:http": "node --test tests/http.test.mjs"
+  },
+  "dependencies": {"react":"19.1.1","react-dom":"19.1.1","bootstrap":"5.3.3"},
+  "devDependencies": {"vite":"6.3.6"},
+  "engines": {"node":">=22"}
+}

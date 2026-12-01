@@ -1,0 +1,28 @@
+TAP version 13
+# Subtest: 01 Registro válido: HTTP 201 y JWT
+ok 1 - 01 Registro válido: HTTP 201 y JWT
+# Subtest: 02 Credenciales incorrectas: HTTP 401
+ok 2 - 02 Credenciales incorrectas: HTTP 401
+# Subtest: 03 Ruta privada y token alterado: HTTP 401
+ok 3 - 03 Ruta privada y token alterado: HTTP 401
+# Subtest: 04 Lista y filtro: HTTP 200 y estructura JSON
+ok 4 - 04 Lista y filtro: HTTP 200 y estructura JSON
+# Subtest: 05 Publicar, consultar, editar y eliminar: HTTP 201/200/404
+ok 5 - 05 Publicar, consultar, editar y eliminar: HTTP 201/200/404
+# Subtest: 06 Inicio válido y sesión: HTTP 200
+ok 6 - 06 Inicio válido y sesión: HTTP 200
+# Subtest: 07 Correo duplicado: HTTP 409
+ok 7 - 07 Correo duplicado: HTTP 409
+# Subtest: 08 Permisos de autor: HTTP 403
+ok 8 - 08 Permisos de autor: HTTP 403
+# Subtest: 09 Validación de datos: HTTP 400
+ok 9 - 09 Validación de datos: HTTP 400
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# Extracto de la ejecución local previa; duraciones omitidas.

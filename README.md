@@ -60,11 +60,15 @@ pip install -r requirements.txt
 python -m playwright install chromium
 npm test
 ```
-Ambas suites inician un servidor aislado con datos temporales. CAPTURE_EVIDENCE=1 activa capturas. GitHub Actions permite ejecutar compilación y pruebas.
+Ambas suites inician un servidor aislado con datos temporales. CAPTURE_EVIDENCE=1 activa capturas. GitHub Actions está configurado para ejecutar compilación y pruebas. La suite HTTP local obtuvo 9/9 aprobadas; el extracto del registro se encuentra en `evidence/http-resultados.txt`. La compilación y las siete pruebas de navegador siguen pendientes de una ejecución exitosa verificada.
 
 ## Despliegue
 Repositorio: https://github.com/MonetJuan/jardin-digital
-URL de producción: pendiente.
+URL de producción: pendiente de activación y comprobación.
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https%3A%2F%2Fgithub.com%2FMonetJuan%2Fjardin-digital)
+
+La configuración indica `plan: free`. Revisar que la pantalla de confirmación indique el plan gratuito antes de autorizar.
 render.yaml configura un servicio Node en Render. El plan gratuito no dispone de almacenamiento persistente: los datos pueden perderse al reiniciar. Verificar /api/health, registrar una cuenta de prueba y publicar una nota para comprobar funcionamiento.
 
 ## Alcance
